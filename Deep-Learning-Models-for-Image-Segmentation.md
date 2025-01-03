@@ -17,7 +17,7 @@ Deep learning models for semantic image segmentation are trained to assign a cla
 
   - #### Fully Convolutional Network
   - #### U-Net
-[Implementation] (https://github.com/athenas-lab/Segmentation_Models/)
+[Implementation](https://github.com/athenas-lab/Segmentation_Models/)
   - #### Feature Pyramid Network
 
 * ### [Transformer Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Transformer-Models)
