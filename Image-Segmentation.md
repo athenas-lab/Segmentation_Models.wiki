@@ -19,7 +19,7 @@ Deep learning models for semantic image segmentation are trained to assign a cla
   - #### U-Net
   - #### Feature Pyramid Network
 
-* ### Transformer Models
+* ### [Transformer Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Transformer-Models)
 
   - #### Segformer
   - #### MaskFormer
