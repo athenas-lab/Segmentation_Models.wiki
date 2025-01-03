@@ -1,14 +1,14 @@
 ## Image Segmentation 
 
 
-### Semantic segmentation
+  - ### Semantic segmentation
 
 Deep learning models for semantic image segmentation are trained to assign a class label for each pixel in an image.
 
 
-### Instance segmentation
+  - ### Instance segmentation
 
-### Panoptic segmentation
+  - ### Panoptic segmentation
 
 ## Semantic Segmentation Models
 * ### Convolutional Models
@@ -21,8 +21,9 @@ Deep learning models for semantic image segmentation are trained to assign a cla
 
 * ### Transformer Models
 
- - #### Segformer
- - #### MaskFormer
+  - #### Segformer
+  - #### MaskFormer
+  - Segment Anything Model
 
 
 
