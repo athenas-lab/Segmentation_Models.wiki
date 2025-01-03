@@ -1,9 +1,10 @@
-Welcome to the Segmentation_Models wiki!
 ## Image Segmentation 
 
-Deep learning models for image segmentation are trained to assign a class label for each pixel in an image.
 
 ### Semantic segmentation
+
+Deep learning models for semantic image segmentation are trained to assign a class label for each pixel in an image.
+
 
 ### Instance segmentation
 
@@ -14,13 +15,14 @@ Deep learning models for image segmentation are trained to assign a class label 
 
 * ### Fully Convolutional Models
 
-* #### Fully Convolutional Network
-* #### U-Net
+  - #### Fully Convolutional Network
+  - #### U-Net
+  - #### Feature Pyramid Network
 
 * ### Transformer Models
 
-* Segformer
-* MaskFormer
+ - #### Segformer
+ - #### MaskFormer
 
 
 
