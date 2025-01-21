@@ -11,11 +11,8 @@ Deep learning models for semantic image segmentation are trained to assign a cla
   - ### Panoptic segmentation
 
 ## Semantic Segmentation Models
-* ### Convolutional Models
 
-* ### [Fully Convolutional Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Convolutional-Models)
-
- 
+* ### [Convolutional Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Convolutional-Models)
 
 * ### [Transformer Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Transformer-Models)
 
