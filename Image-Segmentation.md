@@ -22,7 +22,7 @@ Deep learning models for semantic image segmentation are trained to assign a cla
 
 * ### [Transformer Models](https://github.com/athenas-lab/Segmentation_Models/wiki/Transformer-Models)
 
-  - #### [Segformer](https://arxiv.org/abs/2105.15203)
+  - #### [Segformer]
   - #### MaskFormer
   - #### Segment Anything Model
 
