@@ -14,12 +14,14 @@ Instance segmentation models distinguish between instances of the same class. Si
 
 Combines semantic and instance segmentation. 
 
-## [Image Segmentation](https://github.com/athenas-lab/Segmentation_Models/wiki/2.-Image-Segmentation)
+## Segmentation Models
+- ### [Image Segmentation](https://github.com/athenas-lab/Segmentation_Models/wiki/2.-Image-Segmentation)
 
-## Video Segmentation
-Video segmentation output temporal masks, which requires tracking the objects across frames of the video.
+- ### Video Segmentation
+Video segmentation models output temporal masks, which requires tracking the objects across frames of the video.
 
-## Point Cloud Segmentation
+- ### Point Cloud Segmentation
+3D segmentation models group points based on the classes. 
 
 
 
