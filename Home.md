@@ -1,6 +1,6 @@
 Visual Segmentation groups the pixels of an image or points in a 3D point cloud based on the object classes. Visual segmentation includes image segmentation, video segmentation, and 3D (point cloud) segmentation. Segmentation models typically output one or more masks, along with the class predictions, depending on the type of segmentation. 
 
-## Types of segmentation
+## Types of Segmentation
 
   - ### Semantic segmentation (SS)
 
